@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Client Dashboard in Notion + Google Drive Structure | Zihad Chowdhury, VA Portfolio</title>
+  <meta name="description" content="Build one Notion dashboard where a client can see all of their VA&#x27;s work, plus an organised Google Drive folder for their files.">
+  <link rel="canonical" href="https://portfolio.zihadchowdhury.com/work/notion-client-dashboard/">
+  <link rel="icon" type="image/png" href="../../assets/images/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600&display=swap">
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://zihadchowdhury.com/" aria-label="Zihad Chowdhury, main site">
+        <img src="../../assets/images/logo-96.png" alt="" width="40" height="40">
+        <span>Zihad Chowdhury</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="nav-link" href="../../">← All work</a>
+        <a class="btn btn-primary btn-sm" href="https://calendly.com/zihadchowdhury/discovery-call" target="_blank" rel="noopener">Book a free call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero-work">
+      <div class="container">
+        <p class="project-meta"><span class="tag">Systems &amp; organisation</span> Class 2 · Assignment · Course project, Adil Digital Academy</p>
+        <h1 class="h1-work">Client Dashboard in Notion + Google Drive Structure</h1>
+        <dl class="work-summary">
+          <div><dt>Brief</dt><dd>Build one Notion dashboard where a client can see all of their VA&#x27;s work, plus an organised Google Drive folder for their files.</dd></div>
+          <div><dt>What I made</dt><dd>A Notion dashboard with Tasks (a database with status and due dates), a daily SOP checklist, meeting notes and a Files hub, plus a 7-folder Drive structure with naming rules.</dd></div>
+          <div><dt>Tools</dt><dd>Notion, Google Drive, Google Docs</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <article class="prose">
+<p>The idea: Sarah should never have to ask "where is that?" or "what's
+the status?". Everything I'm working on, how I work, what we agreed in
+meetings and where every file lives is on one page.</p>
+<h2 id="dashboard-layout">Dashboard layout</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Section</th>
+<th>What it holds</th>
+<th>Notion block</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>✅ <strong>Tasks</strong></td>
+<td>Every piece of VA work, with status, priority and due date</td>
+<td>Database (table view, plus a board view grouped by Status)</td>
+</tr>
+<tr class="even">
+<td>📘 <strong>SOP</strong></td>
+<td>My daily routine as a checklist, plus the "never without approval"
+rules</td>
+<td>To-do list + callout</td>
+</tr>
+<tr class="odd">
+<td>📝 <strong>Meeting Notes</strong></td>
+<td>Weekly check-ins: agenda, decisions, action items</td>
+<td>Toggle per meeting + a reusable template</td>
+</tr>
+<tr class="even">
+<td>📁 <strong>Files</strong></td>
+<td>Links to every Drive folder and the naming rule</td>
+<td>Table of links</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tasks-database">Tasks database</h2>
+<p>Properties: <strong>Task</strong> (title) · <strong>Status</strong>
+(Not started / In progress / Waiting on Sarah / Done) ·
+<strong>Priority</strong> (P1 / P2 / P3) · <strong>Due date</strong> ·
+<strong>Area</strong> (Inbox, Calendar, Content, Admin) ·
+<strong>Notes</strong>.</p>
+<p>Views: <em>Table</em> sorted by due date, <em>Board</em> grouped by
+Status, and <em>This week</em> filtered to due dates within 7 days and
+Status not Done.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>Status</th>
+<th>Priority</th>
+<th>Due</th>
+<th>Area</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Set up inbox labels and filters</td>
+<td>Done</td>
+<td>P1</td>
+<td>2 Dec</td>
+<td>Inbox</td>
+</tr>
+<tr class="even">
+<td>Write 3 approved reply templates</td>
+<td>Done</td>
+<td>P2</td>
+<td>3 Dec</td>
+<td>Inbox</td>
+</tr>
+<tr class="odd">
+<td>Daily inbox report to Sarah</td>
+<td>In progress</td>
+<td>P1</td>
+<td>Daily</td>
+<td>Inbox</td>
+</tr>
+<tr class="even">
+<td>Update booking page availability</td>
+<td>Not started</td>
+<td>P2</td>
+<td>9 Dec</td>
+<td>Calendar</td>
+</tr>
+<tr class="odd">
+<td>Approve Q1 package pricing</td>
+<td>Waiting on Sarah</td>
+<td>P2</td>
+<td>10 Dec</td>
+<td>Admin</td>
+</tr>
+<tr class="even">
+<td>Draft December newsletter</td>
+<td>Not started</td>
+<td>P2</td>
+<td>12 Dec</td>
+<td>Content</td>
+</tr>
+<tr class="odd">
+<td>Schedule January content (30 days)</td>
+<td>In progress</td>
+<td>P2</td>
+<td>20 Dec</td>
+<td>Content</td>
+</tr>
+<tr class="even">
+<td>Send December invoices</td>
+<td>Not started</td>
+<td>P1</td>
+<td>31 Dec</td>
+<td>Admin</td>
+</tr>
+</tbody>
+</table>
+<h2 id="sop-daily-va-routine">SOP: daily VA routine</h2>
+<p><strong>Morning (9:00 AM)</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Scan the inbox: new, unread, flagged
+and overdue threads</label></li>
+<li><label><input type="checkbox" />Label every new email: P1 Urgent /
+P2 Action Today / P3 Routine / Waiting</label></li>
+<li><label><input type="checkbox" />Acknowledge any P1 within 1 hour and
+message Sarah on Slack</label></li>
+<li><label><input type="checkbox" />Check today's calendar: meeting
+links, time zones and prep documents</label></li>
+<li><label><input type="checkbox" />Move today's tasks to <em>In
+progress</em></label></li>
+</ul>
+<p><strong>Midday (1:00 PM)</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Second inbox check; reply to P2
+emails using approved templates</label></li>
+<li><label><input type="checkbox" />Send follow-ups due
+today</label></li>
+<li><label><input type="checkbox" />Check scheduled social posts went
+out</label></li>
+</ul>
+<p><strong>End of day (4:30 PM)</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Final inbox check: no P1 or P2 left
+unanswered</label></li>
+<li><label><input type="checkbox" />Log meeting notes and action
+items</label></li>
+<li><label><input type="checkbox" />File new documents in Drive using
+the naming rule</label></li>
+<li><label><input type="checkbox" />Send Sarah the daily report: new,
+replied, waiting, tomorrow's priorities</label></li>
+<li><label><input type="checkbox" />Mark finished tasks
+<em>Done</em></label></li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>Never without Sarah's approval:</strong> refunds,
+discounts, contract changes, new commitments, or sharing files outside
+the company.</p>
+</blockquote>
+<h2 id="meeting-notes">Meeting notes</h2>
+<p><strong>Weekly check-in · Monday 8 Dec, 10:00 AM</strong> · Sarah
+Mitchell, Zihad Chowdhury</p>
+<ul>
+<li><strong>Agenda:</strong> last week's wins and blockers · inbox:
+anything to add to the FAQ · next week's client sessions · approve next
+week's posts</li>
+<li><strong>Decisions:</strong> new-inquiry template approved as v1.1 ·
+discovery calls move to Tuesday and Thursday afternoons</li>
+<li><strong>Action items:</strong> Zihad: update booking availability
+(Tue 9 Dec) · Zihad: draft December newsletter (Fri 12 Dec) · Sarah:
+approve Q1 pricing (Wed 10 Dec)</li>
+</ul>
+<p>Each meeting follows the same template (date, attendees, agenda,
+decisions, action items with owner and due date), so action items can be
+copied straight into Tasks.</p>
+<h2 id="google-drive-structure">Google Drive structure</h2>
+<pre><code>Apex Growth Studio – Client Files/
+├── 00_README – Folder Guide &amp; Naming Rules
+├── 01_Admin                 contracts, invoices, access log
+├── 02_Inbox-Communication   templates, daily inbox reports, FAQ
+├── 03_Calendar-Meetings     agendas, meeting notes
+├── 04_Marketing-Social      content calendar, designs, ad copy
+├── 05_Projects              one subfolder per project: YYYY-MM_ProjectName
+├── 06_SOPs                  procedures
+└── 99_Archive               old versions – move here, never delete</code></pre>
+<h3 id="naming-rules">Naming rules</h3>
+<ol type="1">
+<li><strong>Pattern:</strong>
+<code>YYYY-MM-DD_Client_DocumentType_Version</code>, for example
+<code>2026-12-05_ApexGrowth_DailyInboxReport_v01</code>. Dates first, so
+files sort by time.</li>
+<li><strong>No spaces:</strong> CamelCase inside each part, underscores
+between parts.</li>
+<li><strong>Versions:</strong> <code>v01</code>, <code>v02</code> for
+drafts and <code>v1.0</code> once approved. Never "final" or
+"final2".</li>
+<li><strong>Ongoing documents</strong> (SOPs, trackers) skip the date:
+<code>ApexGrowth_SOP_InboxManagement_v1.2</code>.</li>
+<li><strong>Old versions</strong> move to <code>99_Archive</code>, so
+only the current version sits in the working folder.</li>
+</ol>
+<p><strong>Access:</strong> Sarah has full access. The VA can edit this
+folder only, with contracts and invoices view-only. Sharing outside the
+company needs Sarah's approval.</p>
+
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="container contact-inner">
+      <div>
+        <h2 id="contact-title">Want this kind of work done for you?</h2>
+        <p>Tell me what’s on your plate. The first call is free and there’s no obligation.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn btn-light" href="https://calendly.com/zihadchowdhury/discovery-call" target="_blank" rel="noopener">Book a free 20-min call</a>
+        <p class="contact-alt">Or email <a class="contact-link" href="mailto:hello@zihadchowdhury.com">hello@zihadchowdhury.com</a></p>
+      </div>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Zihad Chowdhury · Virtual Assistant · <a href="https://zihadchowdhury.com/">zihadchowdhury.com</a></p>
+      <ul class="social">
+        <li><a href="mailto:hello@zihadchowdhury.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/zihad-chowdhury/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

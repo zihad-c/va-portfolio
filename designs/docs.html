@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600&display=swap">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--f-body); color: var(--c-text); background: #fff; }
+  .doc { width: 1240px; height: 1754px; padding: 110px 120px; display: none; flex-direction: column; position: relative; }
+  .doc.on { display: flex; }
+  .brand { display: flex; align-items: center; gap: 18px; font: 600 30px/1 var(--f-head); }
+  .brand img { width: 64px; height: 64px; border-radius: 12px; border: 1px solid var(--c-border); }
+  h1 { font: 600 76px/1 var(--f-head); letter-spacing: -.03em; }
+  .muted { color: var(--c-text-2); }
+  .lbl { font-size: 19px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--c-text-2); }
+  table { width: 100%; border-collapse: collapse; font-size: 24px; }
+  th { text-align: left; font-size: 19px; letter-spacing: .1em; text-transform: uppercase; color: var(--c-text-2); padding: 18px 0; border-bottom: 2px solid var(--c-text); }
+  td { padding: 26px 0; border-bottom: 1px solid var(--c-border); vertical-align: top; }
+  .r { text-align: right; }
+  .total { display: flex; justify-content: space-between; align-items: center; background: var(--c-primary); color: #fff; padding: 34px 40px; border-radius: 16px; margin-top: 40px; font: 600 34px/1 var(--f-head); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px; }
+  .box { background: var(--c-bg); border: 1px solid var(--c-border); border-radius: 16px; padding: 30px 34px; font-size: 22px; line-height: 1.6; }
+
+  /* brochure */
+  .bro { background: var(--c-bg); padding: 100px 100px; }
+  .pk { background: #fff; border: 1px solid var(--c-border); border-radius: 24px; padding: 44px 38px; display: flex; flex-direction: column; }
+  .pk.hot { background: var(--c-primary); color: #fff; border-color: var(--c-primary); transform: translateY(-16px); box-shadow: 0 20px 50px rgb(30 58 138 / .25); }
+  .pk h3 { font: 600 34px/1.1 var(--f-head); }
+  .price { white-space: nowrap; font: 600 60px/1 var(--f-head); letter-spacing: -.03em; margin-top: 22px; }
+  .price small { font: 500 22px var(--f-body); opacity: .7; letter-spacing: 0; }
+  .pk ul { list-style: none; margin-top: 30px; display: grid; gap: 14px; font-size: 21px; line-height: 1.45; }
+  .pk li { display: flex; gap: 12px; }
+  .pk li::before { content: "✓"; color: var(--c-accent); font-weight: 800; }
+  .pk.hot li::before { color: #FFD66B; }
+  .chip { display: inline-block; padding: 8px 18px; border-radius: 999px; font-size: 17px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+
+<!-- ===== Class 11: invoice template ===== -->
+<section class="doc" id="invoice">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start">
+    <div class="brand"><img src="../assets/images/logo-96.png" alt="">Zihad Chowdhury</div>
+    <div style="text-align:right"><h1>Invoice</h1><p class="muted" style="font-size:24px;margin-top:14px">INV-2027-001</p></div>
+  </div>
+
+  <div class="grid" style="margin-top:90px">
+    <div><p class="lbl">Billed to</p><p style="font-size:24px;line-height:1.6;margin-top:12px"><b>Apex Growth Studio</b><br>Attn: Sarah Mitchell<br>accounts@apexgrowth.example</p></div>
+    <div><p class="lbl">From</p><p style="font-size:24px;line-height:1.6;margin-top:12px"><b>Zihad Chowdhury</b><br>Virtual Assistant<br>hello@zihadchowdhury.com</p></div>
+    <div><p class="lbl">Details</p><p style="font-size:24px;line-height:1.6;margin-top:12px">Issued: 1 Feb 2027<br>Period: 1–31 Jan 2027<br><b>Due: 8 Feb 2027</b></p></div>
+  </div>
+
+  <table style="margin-top:80px">
+    <thead><tr><th style="width:56%">Service</th><th class="r">Qty</th><th class="r">Rate</th><th class="r">Amount</th></tr></thead>
+    <tbody>
+      <tr><td><b>Monthly VA retainer: Standard</b><br><span class="muted" style="font-size:20px">Inbox and calendar management, daily reports, content scheduling (up to 80 hrs)</span></td><td class="r">1</td><td class="r">$800.00</td><td class="r">$800.00</td></tr>
+      <tr><td><b>Workshop support (22 Jan)</b><br><span class="muted" style="font-size:20px">Registration page, reminder emails, Zoom hosting, replay upload</span></td><td class="r">6 hrs</td><td class="r">$12.00</td><td class="r">$72.00</td></tr>
+      <tr><td><b>Social post designs (5)</b><br><span class="muted" style="font-size:20px">One-off design work outside the retainer</span></td><td class="r">5</td><td class="r">$10.00</td><td class="r">$50.00</td></tr>
+    </tbody>
+  </table>
+
+  <div style="display:flex;justify-content:flex-end;margin-top:30px">
+    <div style="width:46%;font-size:24px;display:grid;gap:14px">
+      <div style="display:flex;justify-content:space-between"><span class="muted">Subtotal</span><span>$922.00</span></div>
+      <div style="display:flex;justify-content:space-between"><span class="muted">Discount</span><span>$0.00</span></div>
+    </div>
+  </div>
+  <div class="total"><span>Total due (USD)</span><span>$922.00</span></div>
+
+  <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:70px">
+    <div class="box"><p class="lbl" style="margin-bottom:10px">How to pay</p><b>Wise</b> (USD account): details sent with this invoice<br><b>Payoneer</b> or <b>PayPal</b>: hello@zihadchowdhury.com<br>Please put <b>INV-2027-001</b> as the reference.</div>
+    <div class="box"><p class="lbl" style="margin-bottom:10px">Terms</p>Payment due within 7 days.<br>Retainer billed monthly in advance; extra hours billed in arrears.<br>Unused retainer hours don't roll over.</div>
+  </div>
+  <p class="muted" style="margin-top:auto;padding-top:40px;font-size:21px;text-align:center">Thank you for your business! Questions about this invoice: hello@zihadchowdhury.com</p>
+</section>
+
+<!-- ===== Class 12: service brochure ===== -->
+<section class="doc bro" id="brochure">
+  <div style="display:flex;justify-content:space-between;align-items:center">
+    <div class="brand"><img src="../assets/images/logo-96.png" alt="">Zihad Chowdhury</div>
+    <span class="chip" style="background:var(--c-surface-2);color:var(--c-primary)">VA for coaches & consultants</span>
+  </div>
+  <p class="lbl" style="margin-top:70px">Monthly support packages</p>
+  <h1 style="font-size:72px;line-height:1.05;margin-top:18px;max-width:16ch">Spend your week coaching, not chasing admin.</h1>
+  <p class="muted" style="font-size:27px;line-height:1.5;margin-top:28px;max-width:46ch">I take over the inbox, calendar and client admin that pile up around your sessions, so clients get fast replies and you get your evenings back.</p>
+
+  <div class="grid" style="margin-top:70px;gap:28px;align-items:start">
+    <div class="pk">
+      <h3>Basic</h3><p class="muted" style="font-size:20px;margin-top:8px">Get the inbox under control</p>
+      <p class="price">$450<small> /month</small></p>
+      <p class="muted" style="font-size:19px;margin-top:8px">Up to 40 hours · Mon–Fri</p>
+      <ul><li>Inbox triage, twice daily</li><li>Replies from approved templates</li><li>Calendar booking and reminders</li><li>Weekly summary email</li><li>Response within 1 business day</li></ul>
+    </div>
+    <div class="pk hot">
+      <span class="chip" style="background:#FFD66B;color:var(--c-text);align-self:flex-start;margin-bottom:16px">Most popular</span>
+      <h3>Standard</h3><p style="font-size:20px;margin-top:8px;opacity:.8">Run the whole client journey</p>
+      <p class="price">$800<small> /month</small></p>
+      <p style="font-size:19px;margin-top:8px;opacity:.8">Up to 80 hours · Mon–Fri</p>
+      <ul><li>Everything in Basic, three checks a day</li><li>New-client onboarding kit</li><li>Social scheduling (12 posts/month)</li><li>Invoices and payment follow-up</li><li>Daily report + weekly call</li><li>Same-day replies</li></ul>
+    </div>
+    <div class="pk">
+      <h3>Premium</h3><p class="muted" style="font-size:20px;margin-top:8px">Your operations partner</p>
+      <p class="price">$1,400<small> /month</small></p>
+      <p class="muted" style="font-size:19px;margin-top:8px">Up to 140 hours · Mon–Sat</p>
+      <ul><li>Everything in Standard</li><li>CRM and lead follow-up</li><li>Email newsletter + automations</li><li>Workshop and launch support</li><li>Notion workspace and SOPs</li><li>Priority: 2-hour replies</li></ul>
+    </div>
+  </div>
+
+  <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--c-border);border-radius:20px;padding:34px 40px">
+    <div><p style="font:600 30px/1.2 var(--f-head)">Not sure which fits?</p><p class="muted" style="font-size:22px;margin-top:8px">Book a free 20-minute call: calendly.com/zihadchowdhury/discovery-call</p></div>
+    <div style="text-align:right;font-size:22px;line-height:1.6" class="muted">hello@zihadchowdhury.com<br>zihadchowdhury.com</div>
+  </div>
+</section>
+
+<script>
+  const el = document.getElementById(location.hash.slice(1));
+  if (el) el.classList.add('on');
+</script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+[
+ {
+  "src": "social.html",
+  "hash": "cal-testimonial",
+  "w": 1080,
+  "h": 1080,
+  "out": "assets/work/content-calendar/cal-testimonial.png"
+ },
+ {
+  "src": "social.html",
+  "hash": "cal-myth",
+  "w": 1080,
+  "h": 1080,
+  "out": "assets/work/content-calendar/cal-myth.png"
+ },
+ {
+  "src": "social.html",
+  "hash": "cal-stat",
+  "w": 1080,
+  "h": 1080,
+  "out": "assets/work/content-calendar/cal-stat.png"
+ },
+ {
+  "src": "social.html",
+  "hash": "cal-webinar",
+  "w": 1080,
+  "h": 1080,
+  "out": "assets/work/content-calendar/cal-webinar.png"
+ },
+ {
+  "src": "social.html",
+  "hash": "cal-carousel",
+  "w": 1080,
+  "h": 1080,
+  "out": "assets/work/content-calendar/cal-carousel.png"
+ },
+ {
+  "src": "social.html",
+  "hash": "hw-offer",
+  "w": 1080,
+  "h": 1080,
+  "out": "assets/work/canva-designs/hw-offer.png"
+ },
+ {
+  "src": "social.html",
+  "hash": "hw-tips",
+  "w": 1080,
+  "h": 1080,
+  "out": "assets/work/canva-designs/hw-tips.png"
+ },
+ {
+  "src": "social.html",
+  "hash": "hw-engage",
+  "w": 1080,
+  "h": 1080,
+  "out": "assets/work/canva-designs/hw-engage.png"
+ },
+ {
+  "src": "social.html",
+  "hash": "ad-a",
+  "w": 1080,
+  "h": 1080,
+  "out": "assets/work/ab-test-plan/ad-a.png"
+ },
+ {
+  "src": "social.html",
+  "hash": "ad-b",
+  "w": 1080,
+  "h": 1080,
+  "out": "assets/work/ab-test-plan/ad-b.png"
+ },
+ {
+  "src": "docs.html",
+  "hash": "invoice",
+  "w": 1240,
+  "h": 1754,
+  "out": "assets/work/retargeting-invoice-rate/invoice.png"
+ },
+ {
+  "src": "docs.html",
+  "hash": "brochure",
+  "w": 1240,
+  "h": 1754,
+  "out": "assets/work/service-packages/brochure.png"
+ }
+]
