@@ -82,5 +82,12 @@
   "w": 1240,
   "h": 1754,
   "out": "assets/work/service-packages/brochure.png"
+ },
+ {
+  "src": "docs.html",
+  "hash": "gig",
+  "w": 1280,
+  "h": 769,
+  "out": "assets/work/upwork-fiverr-profiles/gig.png"
  }
 ]

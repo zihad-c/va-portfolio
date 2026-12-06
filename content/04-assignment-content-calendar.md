@@ -57,7 +57,7 @@ A content pillar is a theme the brand posts about again and again. Pillars keep 
 | Thu 7 Jan | Inspire | Instagram + LinkedIn | Single image | Client story: Priya, wellness coach | Picked one offer, raised her price, took a week off. | Read the full story (link) | Design 4 – Client story |
 | Fri 8 Jan | Educate | Instagram | Carousel | Myth vs fact: followers vs a clear offer | Growth comes from a clear offer, not more followers. | Share with a coach friend | Design 5 – Myth vs fact |
 | Sat 9 Jan | Connect | LinkedIn | Poll (engagement) | What's holding your business back most? | A) leads B) time C) systems: comment below. | Comment A, B or C | Design 6 – Poll |
-| Sun 10 Jan | Sell | Instagram | Single image | Workshop: Plan your best quarter yet | Free live workshop, Thu 22 Jan, 7 PM GMT on Zoom. | Register: link in bio | Design 7 – Workshop |
+| Sun 10 Jan | Sell | Instagram | Single image | Workshop: Plan your best quarter yet | Free live workshop, Fri 22 Jan, 7 PM GMT on Zoom. | Register: link in bio | Design 7 – Workshop |
 | Mon 11 Jan | Educate | Instagram + Facebook | Reel | The 15-minute weekly review | 3 questions: what worked, what didn't, what's next. | Save and try it Friday | To design |
 | Tue 12 Jan | Inspire | Instagram | Text post | Why Sarah left consulting to coach | The moment she realised clients needed a plan, not more advice. | Have you had a moment like this? | To design |
 | Wed 13 Jan | Connect | LinkedIn | Q&A stories | Ask Sarah anything about pricing | Answer the top 5 questions on video the next day. | Drop your question in the box | To design |
@@ -67,10 +67,10 @@ A content pillar is a theme the brand posts about again and again. Pillars keep 
 | Sun 17 Jan | Inspire | Instagram | Quote post | "Done is better than perfect." | Ship the offer this week; refine it with real feedback. | Tag someone who needs this | To design |
 | Mon 18 Jan | Connect | Instagram + Facebook | Text post | What are you working on this month? | Community thread: share one goal, cheer one other person. | Reply with your goal | To design |
 | Tue 19 Jan | Educate | Instagram | Carousel | 5 tasks every coach should delegate first | Inbox, scheduling, invoicing, social posting, client onboarding. | Which one would you hand off first? | To design |
-| Wed 20 Jan | Sell | LinkedIn | Story series | Workshop is tomorrow | Countdown sticker, agenda, and a 30-second video from Sarah. | Tap the link to register | To design |
-| Thu 21 Jan | Connect | Instagram | Live | Live workshop: Plan your best quarter yet | Go live; share replay for 48 hours. | Replay link in bio | To design |
-| Fri 22 Jan | Inspire | Instagram | Reel | 3 lessons from the workshop | Short clips: one priority, one metric, one weekly habit. | Which lesson hit home? | To design |
-| Sat 23 Jan | Educate | LinkedIn | Single image | The one metric to watch each week | Booked calls, not followers. Why it predicts revenue. | Save this | To design |
+| Wed 20 Jan | Educate | LinkedIn | Single image | The one metric to watch each week | Booked calls, not followers. Why it predicts revenue. | Save this | To design |
+| Thu 21 Jan | Sell | LinkedIn | Story series | Workshop is tomorrow | Countdown sticker, agenda, and a 30-second video from Sarah. | Tap the link to register | To design |
+| Fri 22 Jan | Connect | Instagram | Live | Live workshop: Plan your best quarter yet | Go live; share replay for 48 hours. | Replay link in bio | To design |
+| Sat 23 Jan | Inspire | Instagram | Reel | 3 lessons from the workshop | Short clips: one priority, one metric, one weekly habit. | Which lesson hit home? | To design |
 | Sun 24 Jan | Connect | Instagram | Story poll | Mornings or evenings for deep work? | Quick poll; share results with a tip the next day. | Vote | To design |
 | Mon 25 Jan | Sell | Instagram + Facebook | Single image | Strategy session: 2 spots left | Last call for January growth sessions. | Book via link in bio | To design |
 | Tue 26 Jan | Educate | Instagram | Carousel | How to onboard a new client in 5 steps | Welcome email, form, kickoff call, shared folder, first check-in. | Save for your next client | To design |

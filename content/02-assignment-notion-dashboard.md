@@ -31,9 +31,9 @@ Views: *Table* sorted by due date, *Board* grouped by Status, and *This week* fi
 | Set up inbox labels and filters | Done | P1 | 2 Dec | Inbox |
 | Write 3 approved reply templates | Done | P2 | 3 Dec | Inbox |
 | Daily inbox report to Sarah | In progress | P1 | Daily | Inbox |
-| Update booking page availability | Not started | P2 | 9 Dec | Calendar |
-| Approve Q1 package pricing | Waiting on Sarah | P2 | 10 Dec | Admin |
-| Draft December newsletter | Not started | P2 | 12 Dec | Content |
+| Update booking page availability | Not started | P2 | 8 Dec | Calendar |
+| Approve Q1 package pricing | Waiting on Sarah | P2 | 9 Dec | Admin |
+| Draft December newsletter | Not started | P2 | 11 Dec | Content |
 | Schedule January content (30 days) | In progress | P2 | 20 Dec | Content |
 | Send December invoices | Not started | P1 | 31 Dec | Admin |
 
@@ -65,11 +65,11 @@ Views: *Table* sorted by due date, *Board* grouped by Status, and *This week* fi
 
 ## Meeting notes
 
-**Weekly check-in · Monday 8 Dec, 10:00 AM** · Sarah Mitchell, Zihad Chowdhury
+**Weekly check-in · Monday 7 Dec, 10:00 AM** · Sarah Mitchell, Zihad Chowdhury
 
 - **Agenda:** last week's wins and blockers · inbox: anything to add to the FAQ · next week's client sessions · approve next week's posts
 - **Decisions:** new-inquiry template approved as v1.1 · discovery calls move to Tuesday and Thursday afternoons
-- **Action items:** Zihad: update booking availability (Tue 9 Dec) · Zihad: draft December newsletter (Fri 12 Dec) · Sarah: approve Q1 pricing (Wed 10 Dec)
+- **Action items:** Zihad: update booking availability (Tue 8 Dec) · Zihad: draft December newsletter (Fri 11 Dec) · Sarah: approve Q1 pricing (Wed 9 Dec)
 
 Each meeting follows the same template (date, attendees, agenda, decisions, action items with owner and due date), so action items can be copied straight into Tasks.
 

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Website (this site) | Zihad Chowdhury, VA Portfolio</title>
+  <meta name="description" content="Launch a portfolio website in my own name with Home, Services, Portfolio and Contact sections and at least 4 projects.">
+  <link rel="canonical" href="https://portfolio.zihadchowdhury.com/work/portfolio-website/">
+  <link rel="icon" type="image/png" href="../../assets/images/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600&display=swap">
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://zihadchowdhury.com/" aria-label="Zihad Chowdhury, main site">
+        <img src="../../assets/images/logo-96.png" alt="" width="40" height="40">
+        <span>Zihad Chowdhury</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="nav-link" href="../../">← All work</a>
+        <a class="btn btn-primary btn-sm" href="https://calendly.com/zihadchowdhury/discovery-call" target="_blank" rel="noopener">Book a free call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero-work">
+      <div class="container">
+        <p class="project-meta"><span class="tag">Personal branding</span> Class 15 · Assignment · Course project, Adil Digital Academy</p>
+        <h1 class="h1-work">Portfolio Website (this site)</h1>
+        <dl class="work-summary">
+          <div><dt>Brief</dt><dd>Launch a portfolio website in my own name with Home, Services, Portfolio and Contact sections and at least 4 projects.</dd></div>
+          <div><dt>What I made</dt><dd>zihadchowdhury.com (Home, Services, Background, Process, Clients, FAQ, Contact) plus this portfolio at portfolio.zihadchowdhury.com, with all course projects and Calendly booking.</dd></div>
+          <div><dt>Tools</dt><dd>HTML/CSS, GitHub Pages, Cloudflare, Calendly</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <article class="prose">
+<h2 id="two-sites-one-brand">Two sites, one brand</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Site</th>
+<th>Job</th>
+<th>Sections</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>zihadchowdhury.com</strong></td>
+<td>Win the first call</td>
+<td>Home (hero + proof strip) · Services · Background · Process ·
+Clients · FAQ · Contact</td>
+</tr>
+<tr class="even">
+<td><strong>portfolio.zihadchowdhury.com</strong></td>
+<td>Prove I can do the work</td>
+<td>Work samples (one card per project) · a full page for each project ·
+Contact</td>
+</tr>
+</tbody>
+</table>
+<p>Both use the same colours, fonts (Poppins and Inter), logo and
+buttons, so moving between them feels like one site.</p>
+<h2 id="requirements-checklist">Requirements checklist</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Requirement</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Home</strong></td>
+<td>Main site hero: "Your dedicated virtual assistant", with book-a-call
+and résumé buttons</td>
+</tr>
+<tr class="even">
+<td><strong>Services</strong></td>
+<td>Main site: Inbox management · Calendar &amp; scheduling · Research
+&amp; reports · Social media support</td>
+</tr>
+<tr class="odd">
+<td><strong>Portfolio: at least 4 projects, each with a 1-line
+description</strong></td>
+<td>This site: every course project has a card with Brief, What I made
+and Tools, and its own page</td>
+</tr>
+<tr class="even">
+<td><strong>Contact with Calendly</strong></td>
+<td>Every page ends with "Book a free 20-min call" (Calendly) and an
+email link</td>
+</tr>
+<tr class="odd">
+<td><strong>Live and fast</strong></td>
+<td>Static HTML on GitHub Pages behind Cloudflare DNS. No page builder,
+no tracking scripts, images sized for the web</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-its-built">How it's built</h2>
+<ul>
+<li><strong>Content:</strong> each project is one Markdown file with a
+short header (title, class, brief, what I made, tools).</li>
+<li><strong>Build:</strong> a small script turns those files into pages
+and adds a card to the homepage, so a new project takes minutes to
+publish.</li>
+<li><strong>Hosting:</strong> GitHub Pages (free) with a custom
+subdomain; DNS on Cloudflare (CNAME <code>portfolio</code> →
+<code>zihad-c.github.io</code>), with HTTPS enforced.</li>
+<li><strong>Accessibility:</strong> skip link, visible keyboard focus,
+real headings, alt text on every design, and colours that pass WCAG AA
+contrast.</li>
+</ul>
+<h2 id="advanced-seo">Advanced: SEO</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Page</th>
+<th>Title tag</th>
+<th>Meta description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Portfolio home</td>
+<td>Portfolio | Zihad Chowdhury, Virtual Assistant</td>
+<td>Work samples from Zihad Chowdhury, virtual assistant: inbox,
+scheduling, research and social media projects.</td>
+</tr>
+<tr class="even">
+<td>Each project</td>
+<td>[Project title] | Zihad Chowdhury, VA Portfolio</td>
+<td>The one-line brief of that project</td>
+</tr>
+<tr class="odd">
+<td>Main site</td>
+<td>Zihad Chowdhury | Virtual Assistant for Founders &amp;
+Creatives</td>
+<td>Zihad Chowdhury is a detail-oriented virtual assistant for founders,
+coaches and creators…</td>
+</tr>
+</tbody>
+</table>
+<p>Every page also has a canonical URL and Open Graph tags, so links
+shared on LinkedIn show a proper title, description and image.</p>
+<p class="note">Next step after launch: search Google for "Zihad Chowdhury virtual assistant", screenshot where the site appears, and submit both sites in Google Search Console.</p>
+
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="container contact-inner">
+      <div>
+        <h2 id="contact-title">Want this kind of work done for you?</h2>
+        <p>Tell me what’s on your plate. The first call is free and there’s no obligation.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn btn-light" href="https://calendly.com/zihadchowdhury/discovery-call" target="_blank" rel="noopener">Book a free 20-min call</a>
+        <p class="contact-alt">Or email <a class="contact-link" href="mailto:hello@zihadchowdhury.com">hello@zihadchowdhury.com</a></p>
+      </div>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Zihad Chowdhury · Virtual Assistant · <a href="https://zihadchowdhury.com/">zihadchowdhury.com</a></p>
+      <ul class="social">
+        <li><a href="mailto:hello@zihadchowdhury.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/zihad-chowdhury/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3-Email Welcome Automation | Zihad Chowdhury, VA Portfolio</title>
+  <meta name="description" content="Build an email drip that runs by itself whenever someone new subscribes.">
+  <link rel="canonical" href="https://portfolio.zihadchowdhury.com/work/welcome-email-sequence/">
+  <link rel="icon" type="image/png" href="../../assets/images/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600&display=swap">
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://zihadchowdhury.com/" aria-label="Zihad Chowdhury, main site">
+        <img src="../../assets/images/logo-96.png" alt="" width="40" height="40">
+        <span>Zihad Chowdhury</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="nav-link" href="../../">← All work</a>
+        <a class="btn btn-primary btn-sm" href="https://calendly.com/zihadchowdhury/discovery-call" target="_blank" rel="noopener">Book a free call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero-work">
+      <div class="container">
+        <p class="project-meta"><span class="tag">Email marketing</span> Class 7 · Assignment · Course project, Adil Digital Academy</p>
+        <h1 class="h1-work">3-Email Welcome Automation</h1>
+        <dl class="work-summary">
+          <div><dt>Brief</dt><dd>Build an email drip that runs by itself whenever someone new subscribes.</dd></div>
+          <div><dt>What I made</dt><dd>A three-email welcome sequence (welcome, quick tip, offer) with timing, the Mailchimp automation set-up, and a comparison of an AI draft with my rewrite.</dd></div>
+          <div><dt>Tools</dt><dd>Mailchimp, Zapier, Calendly</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <article class="prose">
+<p><strong>Trigger:</strong> someone joins the <em>Apex Growth –
+Newsletter</em> audience (for example, after downloading the "90-Day
+Focus Planner"). <strong>Goal:</strong> turn a new subscriber into a
+booked strategy session within 10 days.</p>
+<h2 id="the-flow">The flow</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Email</th>
+<th>Sends</th>
+<th>Job</th>
+<th>Main link</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Welcome</strong></td>
+<td>Immediately</td>
+<td>Deliver the freebie, set expectations, get a reply</td>
+<td>Download the planner</td>
+</tr>
+<tr class="even">
+<td><strong>2. Quick win</strong></td>
+<td>Day 3</td>
+<td>Give one useful tip so they trust the advice</td>
+<td>Read the 4-day week playbook</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Offer</strong></td>
+<td>Day 7</td>
+<td>Invite them to a free strategy session</td>
+<td>Book a session</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mailchimp set-up:</strong> Automations → Customer Journeys →
+starting point <em>Contact joins audience</em> → Send email 1 → Delay 3
+days → Send email 2 → Delay 4 days → Condition: <em>has not booked</em>
+(tag <code>booked</code>) → Send email 3. Anyone who books is tagged
+<code>booked</code> by the Calendly–Mailchimp Zap and skips email 3.</p>
+<h2 id="email-1-welcome-sends-immediately">Email 1: Welcome (sends
+immediately)</h2>
+<blockquote>
+<p><strong>Subject:</strong> Your 90-Day Focus Planner is here 🎯</p>
+<p>Hi *|FNAME|*,</p>
+<p>Welcome! Here's your planner, as promised: <strong>[Download the
+90-Day Focus Planner]</strong></p>
+<p>Quick tip: print page 2 and fill in just the top box today. It takes
+three minutes and makes the rest easy.</p>
+<p>Over the next week I'll send you two more short emails: one simple
+habit that frees up time, and one way we can work on your plan
+together.</p>
+<p>One question before you go: <strong>what's the one thing you most
+want to fix in your business this quarter?</strong> Just hit reply. I
+read every answer.</p>
+<p>Sarah</p>
+</blockquote>
+<h2 id="email-2-quick-win-day-3">Email 2: Quick win (day 3)</h2>
+<blockquote>
+<p><strong>Subject:</strong> The calendar trick that gave Priya her
+Fridays back</p>
+<p>Hi *|FNAME|*,</p>
+<p>Priya, a wellness coach we work with, was taking client calls
+whenever someone asked. Her week had no shape, and she was tired all the
+time.</p>
+<p>We tried one change: <strong>theme the days.</strong> Client calls
+only on Tuesday and Thursday. Content on Monday. Admin on Wednesday
+morning. Friday protected.</p>
+<p>Clients didn't mind. They just booked the next open slot. Within a
+month, Priya had her Fridays back.</p>
+<p>Want the full playbook? <strong>[Read: The 4-day work week
+playbook]</strong></p>
+<p>Sarah</p>
+</blockquote>
+<h2 id="email-3-offer-day-7">Email 3: Offer (day 7)</h2>
+<blockquote>
+<p><strong>Subject:</strong> Want a second pair of eyes on your
+plan?</p>
+<p>Hi *|FNAME|*,</p>
+<p>If you've filled in your planner, you've probably found one or two
+things that don't quite add up: too many priorities, or not enough
+hours.</p>
+<p>That's exactly what our <strong>free 30-minute strategy
+session</strong> is for. We'll look at your plan together and agree on
+the <em>one</em> priority that will move your business most in the next
+90 days.</p>
+<p>No pitch, no pressure. If it makes sense to work together afterwards,
+I'll tell you how; if not, you'll still leave with a clear plan.</p>
+<p><strong>[Book your free session]</strong>. There are 5 spots left
+this month.</p>
+<p>Sarah</p>
+<p><em>P.S. Not ready yet? No problem. You'll keep getting one useful
+email a week.</em></p>
+</blockquote>
+<h2 id="ai-draft-vs-my-version-email-3">AI draft vs my version (email
+3)</h2>
+<div class="grid-2">
+
+<div>
+
+<p><strong>Typical AI first draft</strong> (generic prompt: "write a
+sales email for a coaching consultation")</p>
+<blockquote>
+<p><strong>Subject:</strong> Unlock Your Business Potential Today!</p>
+<p>Dear Subscriber, Are you ready to take your business to the next
+level? Our expert coaching services can help you achieve your goals
+faster. Book a free consultation now and start your journey to
+success!</p>
+</blockquote>
+</div>
+
+<div>
+
+<p><strong>What I changed</strong></p>
+<ul>
+<li><strong>Subject:</strong> removed hype words ("unlock", "potential")
+that sound like spam and can hurt deliverability; used a soft question
+instead.</li>
+<li><strong>Personal:</strong> first name and Sarah's voice, not "Dear
+Subscriber".</li>
+<li><strong>Specific:</strong> links back to the planner they downloaded
+and names one concrete outcome.</li>
+<li><strong>Trust:</strong> "no pitch, no pressure", plus a P.S. for
+people who aren't ready.</li>
+</ul>
+</div>
+
+</div>
+
+<p><strong>Why mine works better:</strong> the AI version could be sent
+by any business to anyone. Mine continues a conversation the reader has
+already started, so it feels like the next step rather than an
+advert.</p>
+
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="container contact-inner">
+      <div>
+        <h2 id="contact-title">Want this kind of work done for you?</h2>
+        <p>Tell me what’s on your plate. The first call is free and there’s no obligation.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn btn-light" href="https://calendly.com/zihadchowdhury/discovery-call" target="_blank" rel="noopener">Book a free 20-min call</a>
+        <p class="contact-alt">Or email <a class="contact-link" href="mailto:hello@zihadchowdhury.com">hello@zihadchowdhury.com</a></p>
+      </div>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Zihad Chowdhury · Virtual Assistant · <a href="https://zihadchowdhury.com/">zihadchowdhury.com</a></p>
+      <ul class="social">
+        <li><a href="mailto:hello@zihadchowdhury.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/zihad-chowdhury/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
